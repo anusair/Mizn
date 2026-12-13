@@ -1,0 +1,49 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: soil-backend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    command: npm run dev
+    env_file:
+      - ./backend/.env
+    restart: unless-stopped
+  
+  database: 
+    image: postgres:18
+    container_name: soil-database
+    environment:
+      POSTGRES_USER: soil_user
+      POSTGRES_PASSWORD: soil_password
+      POSTGRES_DB: soil_moisture
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U soil_user -d soil_moisture"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+    restart: unless-stopped
+  
+  mqtt:
+    image: eclipse-mosquitto:2
+    container_name: soil_mqtt
+
+    ports:
+      - "1883:1883"
+    
+    volumes:
+      - ./docker/mosquitto/config:/mosquitto/config
+      - ./docker/mosquitto/data:/mosquitto/data
+      - ./docker/mosquitto/log:/mosquitto/log
+    
+    restart: unless-stopped
+volumes:
+  postgres_data:

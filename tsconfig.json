@@ -6,9 +6,7 @@
       "@/*": [
         "./src/*"
       ],
-      "@/assets/*": [
-        "./assets/*"
-      ]
+
     }
   },
   "include": [
@@ -16,5 +14,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "backend/server.ts", "backend/features/plants/plant.model.ts", "backend/features/plants/plant.controller.ts", "backend/features/plants/plant.routes.ts", "backend/features/plants/plant.service.ts", "backend/tsconfig.json"  ]
 }

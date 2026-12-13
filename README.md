@@ -53,14 +53,30 @@ Mizn consists of three main components
 
 ### 📸 Screenshots
 
-#### Home Screen
-![Home Screen](screenshots/home.png)
+<p align="center">
+  <img src="screenshots/darktheme-home.png" width="250" />
+  <img src="screenshots/settings-drak.png" width="250" />
+  <img src="screenshots/settings2-dark.png" width="250" />
+  <img src="screenshots/toastmessage.png" width="250" />
+  <img src="screenshots/addnewplant.png" width="250" />
+  <img src="screenshots/PlantDetails.png" width="250" />
+</p>
 
-#### Plant Management
-![Plant Management](screenshots/plants.png)
+---
 
-#### Plant Details
-![Plant Details](screenshots/plant-details.png)
+### 🔮 Future Improvements
 
-#### Settings
-![Settings](screenshots/settings.png)
+**Some planned improvements include:**
+
+- Historical soil moisture charts and statistics.
+- Push notifications for plants that need watering.
+- Improved sensor calibration and fault detection.
+- Support for multiple IoT devices.
+- Cloud deployment and remote device access.
+- More detailed plant health insights.
+
+---
+
+### 📄 License
+
+This project is currently under development.

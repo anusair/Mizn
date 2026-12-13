@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "soil-moisture",
-    "slug": "soil-moisture",
+    "name": "Mizn",
+    "slug": "mizn",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "soilmoisture",
+    "scheme": "mizn",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
